@@ -64,13 +64,25 @@ def main():
     try:
         from huggingface_hub import HfApi, whoami
     except ImportError:
-        sys.exit("huggingface_hub not installed. Run: pip install huggingface_hub")
+        sys.exit(
+            "huggingface_hub not installed. Run:\n"
+            "    pip3 install huggingface_hub"
+        )
 
     try:
         user = whoami()
         print(f"Authenticated as: {user['name']}\n")
     except Exception:
-        sys.exit("Not logged in. Run: hf auth login")
+        # Deliberately NOT 'hf auth login': the `hf` script is installed into a
+        # per-user bin directory that is often not on PATH (macOS system Python
+        # does this by default), so that advice fails with "command not found".
+        # This form goes through the library and needs no PATH entry.
+        sys.exit(
+            "Not logged in. Run this, and paste a token with WRITE access:\n"
+            '    python3 -c "from huggingface_hub import login; login()"\n\n'
+            "Create one at https://huggingface.co/settings/tokens\n"
+            "(the default new token is read-only and will fail at upload)."
+        )
 
     api = HfApi()
     failed = []

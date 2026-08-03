@@ -1,0 +1,21 @@
+# Runtime dependencies for the Telegram bot only.
+# The fine-tuning and evaluation notebooks run in Colab and install their own
+# pinned stack (unsloth, trl, peft, rouge-score, bert-score) inline -- see
+# README.md -> Evaluation.
+
+# aiogram 3.x is a breaking redesign of 2.x (Router, include_router).
+# This code targets 3.x; a 2.x install fails at import. Pin the major version.
+aiogram>=3.13,<4.0
+
+# Imported directly in handler.py for the Ollama call. It arrives as an
+# aiogram dependency too, but code that imports it should declare it.
+aiohttp>=3.9,<4.0
+
+# Loads .env in config.py.
+python-dotenv>=1.0,<2.0
+
+# Required ONLY if TELEGRAM_PROXY is set. aiogram's AiohttpSession imports
+# aiohttp_socks lazily when a proxy is passed and raises RuntimeError without
+# it -- the original hardcoded-proxy version of run.py failed this way on any
+# machine that did not happen to have it installed. Harmless when unused.
+aiohttp-socks>=0.8,<0.11

@@ -36,6 +36,14 @@ The fine-tuned model matches the reference length distribution almost exactly �
 1.3 words, standard deviation within 0.1. Read the [Limitations](#limitations) before
 citing the ROUGE deltas: a large share of that gain is length calibration, not new knowledge.
 
+## Demo
+
+![Osuda running in Telegram](demo.png)
+
+Unedited conversation with the deployed bot. Note the replies run 40–50 words — the length
+calibration in the table above, visible in practice — and that the assistant holds its scope
+when asked "Can you do anything else?"
+
 **Qualitative example**
 
 > **User:** I'm having trouble with my anger. What can I do?

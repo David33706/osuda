@@ -40,7 +40,7 @@ model is downloaded separately and is subject to its own license terms.
 from unsloth import FastLanguageModel
 
 model, tokenizer = FastLanguageModel.from_pretrained(
-    model_name="David33706/Osuda_llama_unsloth_v1_Lora_adapters",
+    model_name="David33706/Llama-3.1-8B-Osuda-v1-LoRA",
     max_seq_length=2048,
 )
 ```

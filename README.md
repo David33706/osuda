@@ -69,7 +69,7 @@ when asked "Can you do anything else?"
 
 ### LoRA configuration
 
-Read from the published [`adapter_config.json`](https://huggingface.co/David33706/Osuda_llama_unsloth_v1_Lora_adapters/blob/main/adapter_config.json):
+Read from the published [`adapter_config.json`](https://huggingface.co/David33706/Llama-3.1-8B-Osuda-v1-LoRA/blob/main/adapter_config.json):
 
 | Setting | Value |
 |---|---|

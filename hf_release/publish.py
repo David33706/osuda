@@ -31,9 +31,9 @@ HERE = pathlib.Path(__file__).parent
 
 # repo id -> card file to upload as README.md
 REPOS = {
-    "David33706/Osuda_llama_unsloth_v1": "card_merged.md",
-    "David33706/Osuda_llama_unsloth_v1_gguf": "card_gguf.md",
-    "David33706/Osuda_llama_unsloth_v1_Lora_adapters": "card_adapters.md",
+    "David33706/Llama-3.1-8B-Osuda-v1": "card_merged.md",
+    "David33706/Llama-3.1-8B-Osuda-v1-GGUF": "card_gguf.md",
+    "David33706/Llama-3.1-8B-Osuda-v1-LoRA": "card_adapters.md",
 }
 
 COMMIT_MSG = "Fix license: Llama 3.1 Community License, add Built with Llama attribution"

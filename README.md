@@ -227,5 +227,3 @@ Stated plainly, because the headline numbers are easy to over-read.
 - a copy of the Agreement, and a `Notice` file containing:
   `Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.`
 
-> **Status: the published HuggingFace repos do not currently meet these terms** — see
-> [`LLAMA_LICENSE_ACTIONS.md`](LLAMA_LICENSE_ACTIONS.md) for the specific gaps and fixes.
